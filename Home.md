@@ -7,7 +7,8 @@
 - [x] Close Whatsapp Desktop after all done
 
 ### To Do:
-- [ ] Send different messages for each group
-  - [ ] Use JSON to save group names and messages
+- [x] Send different messages for each group
+  - [x] Use JSON to save group names and messages
 - [ ] Send different images for each group
 - [ ] Send more then one image/graph from excel 
+- [ ] Create a menu to managem groups and messages (updating json file)
