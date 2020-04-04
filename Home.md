@@ -11,4 +11,8 @@
   - [x] Use JSON to save group names and messages
 - [ ] Send different images for each group
 - [ ] Send more then one image/graph from excel 
-- [ ] Create a menu to managem groups and messages (updating json file)
+- [X] Create a menu to manage groups and messages (updating json file)
+  - [x] Add new group and message
+    - [ ] add validation to the input
+  - [ ] Edit an existing group/message
+  - [ ] Deleting an existing group/message
